@@ -1,5 +1,3 @@
-"use server";
-
 import { listPostIds } from "@/asset";
 import Link from "next/link";
 import styles from "./PostList.module.css";

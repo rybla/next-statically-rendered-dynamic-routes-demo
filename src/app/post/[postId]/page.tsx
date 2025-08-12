@@ -1,5 +1,3 @@
-"use server";
-
 import { getPost, listPostIds } from "@/asset";
 import { Metadata } from "next";
 import styles from "./page.module.css";
