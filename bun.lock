@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "next-static-test",
+      "name": "next-statically-rendered-dynamic-routes",
       "dependencies": {
         "next": "15.4.6",
         "react": "19.1.0",
